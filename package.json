@@ -1,0 +1,33 @@
+{
+  "name": "opencode-zen-free-fixed",
+  "version": "0.1.42",
+  "description": "OpenCode Zen free models through the public credential, with native streaming protocols. Fork of @magpie-community/opencode-zen-free-auth 0.1.42: sends OpenCode 2.7.0's real core tool definitions (edit, glob, grep, read, shell), so OpenCode Zen's free tier stops answering 429 FreeUsageLimitError to agents other than OpenCode.",
+  "type": "module",
+  "main": "./opencode.mjs",
+  "exports": { ".": "./opencode2.mjs" },
+  "files": [
+    "index.mjs",
+    "opencode.mjs",
+    "opencode2.mjs",
+    "provider.mjs",
+    "core-tools.mjs",
+    "models.mjs",
+    "stream.mjs",
+    "tool-response.mjs",
+    "unc.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": ["opencode", "opencode-plugin", "zen", "free", "magpie"],
+  "license": "MIT",
+  "scripts": { "test": "node --test opencode-zen-free-fixed.test.mjs" },
+  "magpie": {
+    "name": "OpenCode Zen Free (fixed)",
+    "icon": "https://opencode.ai/favicon-v3.ico",
+    "maxConcurrency": 2,
+    "summary": {
+      "zh": "OpenCode Zen 免费模型（修复版）：上游 @magpie-community/opencode-zen-free-auth 0.1.42 的分支，改用 OpenCode 2.7.0 真实的核心工具定义，避免免费档对非 OpenCode 客户端返回 429 FreeUsageLimitError。",
+      "en": "OpenCode Zen free models (fixed): a fork of @magpie-community/opencode-zen-free-auth 0.1.42 that sends OpenCode 2.7.0's real core tool definitions, so Zen's free tier stops answering 429 FreeUsageLimitError to agents other than OpenCode."
+    }
+  }
+}
