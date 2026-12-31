@@ -1,6 +1,6 @@
-# opencode-zen-free-fixed
+# opencode-free
 
-OpenCode Zen 的免费模型，作为 magpie 的**供应商插件**：注册 `opencode-zen-free` 供应商、免密钥登录（key 填 `public`）、自动从 Zen 拉取当前免费模型、伪造 OpenCode 客户端请求。
+OpenCode Zen 的免费模型，作为 magpie 的**供应商插件**：注册 `opencode-free` 供应商、免密钥登录（key 填 `public`）、自动从 Zen 拉取当前免费模型、伪造 OpenCode 客户端请求。
 
 这是 `@magpie-community/opencode-zen-free-auth` 0.1.42 的分支，唯一的行为改动：**发给 Zen 的核心工具定义换成 OpenCode 2.7.0 的真实定义**（见 `core-tools.mjs`）。
 
@@ -16,11 +16,11 @@ OpenCode Zen 的免费档只服务它认为是 OpenCode 自己的请求。除了
 ## 安装
 
 ```sh
-magpie plugin add ./opencode-zen-free-fixed
-magpie provider on opencode-zen-free
+magpie plugin add ./opencode-free
+magpie provider on opencode-free
 ```
 
-装好后在 **Plugins › Installed** 里是 `OpenCode Zen Free (fixed)`；**供应商**页里是 `OpenCode Zen Free`，模型自动拉取（10/10），登录状态沿用原来的 `public` 凭据。上游 `@magpie-community/opencode-zen-free-auth` 不能同时装（同一个 provider id）。
+装好后在 **Plugins › Installed** 里是 `OpenCode Free`；**供应商**页里是 `OpenCode Free`，模型自动拉取（10/10），登录状态沿用原来的 `public` 凭据。上游 `@magpie-community/opencode-zen-free-auth` 不能同时装（同一个 provider id）。
 
 ## 和上游的差异
 
@@ -28,8 +28,8 @@ magpie provider on opencode-zen-free
 | --- | --- |
 | `core-tools.mjs` | 新增：OpenCode 2.7.0 的 `edit/glob/grep/read/shell` 完整定义 |
 | `provider.mjs` | `normalizeTools` 不再补占位定义，改为补真实定义；导出 `normalizeTools` 供测试 |
-| `package.json` | 包名 `opencode-zen-free-fixed`、magpie name/summary |
-| `opencode-zen-free-fixed.test.mjs` | 4 个测试：定义形状、chat/anthropic 协议、不重复 |
+| `package.json` | 包名 `opencode-free`、magpie name/summary |
+| `opencode-free.test.mjs` | 4 个测试：定义形状、chat/anthropic 协议、不重复 |
 
 其余文件（`index.mjs`、`opencode.mjs`、`opencode2.mjs`、`models.mjs`、`stream.mjs`、`tool-response.mjs`、`unc.mjs`）与上游 0.1.42 一致。
 

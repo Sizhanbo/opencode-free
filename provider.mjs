@@ -217,7 +217,7 @@ function httpURL(value) {
 function requirePublic(auth) {
   if (auth?.type !== "api" || auth.key !== "public") {
     throw new Error(
-      "OpenCode Zen Free uses the public credential. Enable its free access login method.",
+      "OpenCode Free uses the public credential. Enable its free access login method.",
     );
   }
 }
@@ -914,7 +914,7 @@ async function server(_input, options = {}) {
     async config(cfg) {
       cfg.provider ??= {};
       cfg.provider[PROVIDER] ??= {
-        name: "OpenCode Zen Free",
+        name: "OpenCode Free",
         npm: SDK.chat,
         api: baseURL,
         models: configModels(known),
@@ -1041,7 +1041,7 @@ async function server(_input, options = {}) {
         };
       },
       async usage() {
-        return { plan: "OpenCode Zen Free", windows: [] };
+        return { plan: "OpenCode Free", windows: [] };
       },
     },
     provider: {
